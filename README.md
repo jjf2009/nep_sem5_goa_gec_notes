@@ -108,8 +108,10 @@ A standardized, unit-wise organized collection of lecture notes, presentations, 
 
 ### Unit 1
 - [DBMS_Unit1_Database_System_Concepts_and_Architecture_Notes.pdf](DBMS/Unit%201/DBMS_Unit1_Database_System_Concepts_and_Architecture_Notes.pdf)
+- [DBMS_Unit1_ER_Model_and_Relationships_Notes.pdf](DBMS/Unit%201/DBMS_Unit1_ER_Model_and_Relationships_Notes.pdf)
 - [DBMS_Unit1_Integrity_Constraints_and_Domain_Rules_Notes.pdf](DBMS/Unit%201/DBMS_Unit1_Integrity_Constraints_and_Domain_Rules_Notes.pdf)
 - [DBMS_Unit1_Introduction_to_DBMS_Notes.pdf](DBMS/Unit%201/DBMS_Unit1_Introduction_to_DBMS_Notes.pdf)
+- [DBMS_Unit1_Relational_Keys_Notes.pdf](DBMS/Unit%201/DBMS_Unit1_Relational_Keys_Notes.pdf)
 
 ### Unit 3
 - [DBMS_Unit3_Concurrency_Control_Elmasri_Notes.pdf](DBMS/Unit%203/DBMS_Unit3_Concurrency_Control_Elmasri_Notes.pdf)
@@ -117,10 +119,16 @@ A standardized, unit-wise organized collection of lecture notes, presentations, 
 - [DBMS_Unit3_Concurrency_Control_Techniques_Notes.pdf](DBMS/Unit%203/DBMS_Unit3_Concurrency_Control_Techniques_Notes.pdf)
 - [DBMS_Unit3_Query_Optimization_Elmasri_Notes.pdf](DBMS/Unit%203/DBMS_Unit3_Query_Optimization_Elmasri_Notes.pdf)
 - [DBMS_Unit3_Query_Processing_Korth_Notes.pdf](DBMS/Unit%203/DBMS_Unit3_Query_Processing_Korth_Notes.pdf)
+- [DBMS_Unit3_Query_Processing_and_Optimization_Notes.pdf](DBMS/Unit%203/DBMS_Unit3_Query_Processing_and_Optimization_Notes.pdf)
 - [DBMS_Unit3_Transaction_Processing_Elmasri_Notes.pdf](DBMS/Unit%203/DBMS_Unit3_Transaction_Processing_Elmasri_Notes.pdf)
 - [DBMS_Unit3_Transactions_and_ACID_Properties_Notes.pdf](DBMS/Unit%203/DBMS_Unit3_Transactions_and_ACID_Properties_Notes.pdf)
 
+### Unit 4
+- [DBMS_Unit4_NoSQL_Databases_Notes.pdf](DBMS/Unit%204/DBMS_Unit4_NoSQL_Databases_Notes.pdf)
+
 ### Question Papers
+- [DBMS_Question_Bank_Part1_Notes.pdf](DBMS/Question%20Papers/DBMS_Question_Bank_Part1_Notes.pdf)
+- [DBMS_Question_Bank_Part2_Notes.pdf](DBMS/Question%20Papers/DBMS_Question_Bank_Part2_Notes.pdf)
 - [DBMS_Question_Paper_Previous_Years_Compilation.pdf](DBMS/Question%20Papers/DBMS_Question_Paper_Previous_Years_Compilation.pdf)
 
 ### Reference Books
